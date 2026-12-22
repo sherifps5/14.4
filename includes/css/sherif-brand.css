@@ -15,7 +15,7 @@ html body {
     margin: 0;
     color: #ffffff !important;
     background-color: #06112b !important;
-    background-image: url("../assets/sherif-neon-bg.webp") !important;
+    background-image: url("../assets/sherif-neon-bg.jpg") !important;
     background-repeat: no-repeat !important;
     background-position: center center !important;
     background-size: 100% 100% !important;
@@ -69,7 +69,7 @@ html body #exploitActions {
 /* Cache page: transparent stage, bright readable progress indicator. */
 html body.cache-page {
     background-color: #06112b !important;
-    background-image: url("../assets/sherif-neon-bg.webp") !important;
+    background-image: url("../assets/sherif-neon-bg.jpg") !important;
     background-repeat: no-repeat !important;
     background-position: center center !important;
     background-size: 100% 100% !important;
