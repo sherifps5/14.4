@@ -1,3 +1,4 @@
+```css
 /* =========================================================
    SHERIF EID GAMING HOST - TRANSPARENT NEON THEME
    Presentation-only layer. Exploit and payload scripts untouched.
@@ -19,17 +20,15 @@ html body {
     background-repeat: no-repeat !important;
     background-position: center center !important;
     background-size: 100% 100% !important;
-    background-attachment: fixed !important;
 }
 
-/* Remove the separate floating name/phone badge.
-   The name and phone are already part of the background artwork. */
+/* Remove the separate floating name/phone badge. */
 html body .sherif-brand {
     display: none !important;
     visibility: hidden !important;
 }
 
-/* The artwork must remain visible through page wrappers. */
+/* Keep artwork visible through page wrappers. */
 html body .mainContainer,
 html body main,
 html body section,
@@ -40,13 +39,14 @@ html body .cache-screen {
     background-image: none !important;
 }
 
-/* Clear opaque theme backgrounds while retaining readable glass panels. */
+/* Transparent main backgrounds. */
 html body .bg-gray-900,
 html body #initial-screen.compact {
     background-color: rgba(3, 12, 34, 0.18) !important;
     background-image: none !important;
 }
 
+/* Glass panels. */
 html body .bg-gray-800,
 html body #exploit-status-panel,
 html body #payloadsSection,
@@ -58,6 +58,7 @@ html body #default-tab-content {
     border-radius: 14px !important;
 }
 
+/* Tabs and action sections. */
 html body .bg-gray-700,
 html body .bg-gray-700\/60,
 html body .tabs,
@@ -66,14 +67,13 @@ html body #exploitActions {
     background-color: rgba(8, 37, 87, 0.48) !important;
 }
 
-/* Cache page: transparent stage, bright readable progress indicator. */
+/* Cache page background. */
 html body.cache-page {
     background-color: #06112b !important;
     background-image: url("../assets/sherif-neon-bg.webp") !important;
     background-repeat: no-repeat !important;
     background-position: center center !important;
     background-size: 100% 100% !important;
-    background-attachment: fixed !important;
 }
 
 html body.cache-page .mainContainer,
@@ -81,6 +81,7 @@ html body.cache-page .cache-screen {
     background: transparent !important;
 }
 
+/* Cache title. */
 html body .cache-title {
     color: #ffe16a !important;
     font-weight: 900 !important;
@@ -92,6 +93,7 @@ html body .cache-subtitle {
     text-shadow: 0 1px 4px #00102f !important;
 }
 
+/* Progress bar. */
 html body .progress-bar-wrap {
     width: 78vw !important;
     max-width: 440px !important;
@@ -111,7 +113,7 @@ html body #cachePercent {
     text-shadow: 0 0 10px #00cfff !important;
 }
 
-/* Refined controls: translucent blue glass with cyan edge. */
+/* Blue glass controls. */
 html body button,
 html body input[type="button"],
 html body input[type="submit"] {
@@ -128,6 +130,7 @@ html body input[type="submit"]:active {
     background-color: rgba(0, 190, 255, 0.72) !important;
 }
 
+/* Selected firmware and tabs. */
 html body .fwSelected,
 html body .tabs button[aria-selected="true"] {
     color: #ffffff !important;
@@ -135,7 +138,7 @@ html body .tabs button[aria-selected="true"] {
     border-color: #00e5ff !important;
 }
 
-/* Text remains readable over the artwork. */
+/* Readable text. */
 html body h1,
 html body h2,
 html body h3,
@@ -144,7 +147,7 @@ html body .text-white {
     text-shadow: 0 1px 4px rgba(0, 8, 28, 0.75);
 }
 
-/* Keep the small host signature at the bottom only. */
+/* Footer signature. */
 html body .sherif-footer {
     position: fixed !important;
     left: 0 !important;
@@ -167,9 +170,11 @@ html body.cache-page .sherif-footer {
     html body {
         background-size: 100% 100% !important;
     }
+
     html body .bg-gray-800,
     html body #exploit-status-panel,
     html body #payloadsSection {
         background-color: rgba(4, 19, 53, 0.76) !important;
     }
 }
+```
